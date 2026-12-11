@@ -1,0 +1,26 @@
+body {
+  background-color: #f5f3ee;
+  color: #333333;
+  padding: 24px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  text-align: center;
+}button {
+  background-color: #234b43;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 16px;
+  width: 100%;
+  font-size: 16px;
+}
+img {
+  width: 75%;
+  max-width: 300px;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
